@@ -40,11 +40,11 @@ function doGet(e) {
         amount: Number(row[2])
       }));
 
-    const result = {
-      ok: true,
-      supporters,
-      total: supporters.reduce((sum, p) => sum + p.amount, 0)
-    };
+  const result = {
+  ok: true,
+  supporters: supporters,
+  total: supporters.reduce((sum, person) => sum + person.amount, 0)
+};
 
     const json = JSON.stringify(result);
 
