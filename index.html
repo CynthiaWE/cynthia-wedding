@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#9d315e">
+  <title>Gushyigikira UWIZEYIMANA Cynthia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="topline">URUKUNDO • UBUMWE • UMUGISHA</div>
+    <div class="heart">♡</div>
+    <p class="eyebrow">LISTE YO GUSHYIGIKIRA</p>
+    <h1>UWIZEYIMANA<br><span>Cynthia</span></h1>
+    <p class="date">UBUKWE • 23/01/2027</p>
+    <p class="intro">Dushyigikire Cynthia muri uru rugendo rwiza. Imana ibahe umugisha.</p>
+  </header>
+
+  <main class="container">
+    <section class="stats">
+      <article class="stat-card"><span class="stat-icon">👥</span><div><strong id="peopleCount">—</strong><small>Abiyandikishije</small></div></article>
+      <article class="stat-card"><span class="stat-icon">💗</span><div><strong id="totalAmount">—</strong><small>Amafaranga biyemeje</small></div></article>
+    </section>
+
+    <section class="panel signup">
+      <div class="section-heading">
+        <div><p class="eyebrow">TWISHIMIRE KUBA HAMWE</p><h2>Iyandikishe hano</h2></div>
+        <span class="flower">✿</span>
+      </div>
+      <form id="signupForm">
+        <label for="fullName">Amazina yawe</label>
+        <input id="fullName" name="name" type="text" maxlength="80" placeholder="Andika amazina yawe" required>
+        <label for="amount">Amafaranga (Frw)</label>
+        <input id="amount" name="amount" type="number" min="1" step="1" placeholder="Urugero: 5000" required>
+        <button id="saveButton" type="submit">SAVE — Iyandikishe <span>♡</span></button>
+        <p class="form-note">Amakuru wanditse arajya ku rutonde rusangiwe n'abandi bose.</p>
+        <p id="formMessage" class="message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="panel list-panel">
+      <div class="list-title">
+        <div><p class="eyebrow">ABAMAZE KWIYANDIKISHA</p><h2>Urutonde rw'abashyigikiye</h2></div>
+        <button class="refresh" id="refreshButton" type="button" aria-label="Kuvugurura urutonde">↻</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Amazina</th><th>Amafaranga</th></tr></thead>
+          <tbody id="supportersList"><tr><td colspan="3" class="loading">Tegereza gato...</td></tr></tbody>
+        </table>
+      </div>
+      <p class="list-foot">Urutonde ruvugururwa uko abantu biyandikisha.</p>
+    </section>
+
+    <section class="payment">
+      <div class="payment-heart">♡</div>
+      <div><p class="eyebrow">AMAFARANGA YO GUTANGA</p><h3>0795036525</h3><p>Ibaruye kuri <strong>BYIRINGIRO</strong></p></div>
+    </section>
+
+    <button class="whatsapp" id="shareButton" type="button">Sangiza abandi kuri WhatsApp <span>↗</span></button>
+    <p class="blessing">Imana ibishimire, ibahe umugisha ku bw'uko mushyigikira ibyiza. 🩷🥰</p>
+  </main>
+  <footer>Byubakiwe urukundo n'ubufatanye ♡</footer>
+  <script src="script.js"></script>
+</body>
+</html>
